@@ -1,0 +1,53 @@
+@AI_TaskProcessingPlatform_API_HostAddress = https://localhost:7267
+@accessToken = REPLACE_WITH_BEARER_TOKEN
+
+### Health Check
+GET {{AI_TaskProcessingPlatform_API_HostAddress}}/health
+Accept: application/json
+
+### Register
+POST {{AI_TaskProcessingPlatform_API_HostAddress}}/api/auth/register
+Content-Type: application/json
+
+{
+  "username": "john.doe",
+  "email": "john.doe@example.com",
+  "password": "StrongPass!123"
+}
+
+### Login
+POST {{AI_TaskProcessingPlatform_API_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "usernameOrEmail": "john.doe@example.com",
+  "password": "StrongPass!123"
+}
+
+### Refresh Token
+POST {{AI_TaskProcessingPlatform_API_HostAddress}}/api/auth/refresh-token
+Content-Type: application/json
+
+{
+  "refreshToken": "replace_with_refresh_token"
+}
+
+### Create Task
+POST {{AI_TaskProcessingPlatform_API_HostAddress}}/api/tasks
+Authorization: Bearer {{accessToken}}
+Content-Type: application/json
+
+{
+  "type": 1,
+  "inputData": "Summarize this text about distributed systems and eventual consistency."
+}
+
+### Get Task By Id
+GET {{AI_TaskProcessingPlatform_API_HostAddress}}/api/tasks/00000000-0000-0000-0000-000000000000
+Authorization: Bearer {{accessToken}}
+Accept: application/json
+
+### Get My Profile
+GET {{AI_TaskProcessingPlatform_API_HostAddress}}/api/users/me
+Authorization: Bearer {{accessToken}}
+Accept: application/json

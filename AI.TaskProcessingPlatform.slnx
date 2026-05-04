@@ -1,0 +1,9 @@
+<Project>
+    <ItemGroup>
+        <ProjectReference Include="..\AI.TaskProcessingPlatform.Domain\AI.TaskProcessingPlatform.Domain.csproj" />
+        <ProjectReference Include="..\AI.TaskProcessingPlatform.Infrastructure\AI.TaskProcessingPlatform.Infrastructure.csproj" />
+        <ProjectReference Include="..\AI.TaskProcessingPlatform.Application\AI.TaskProcessingPlatform.Application.csproj" />
+        <ProjectReference Include="..\AI.TaskProcessingPlatform.WebApi\AI.TaskProcessingPlatform.WebApi.csproj" />
+    </ItemGroup>
+    
+</Project>

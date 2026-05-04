@@ -1,0 +1,11 @@
+D:\Learn\ASP.NET\src\AI.TaskProcessingPlatform.Domain\bin\Release\net10.0\AI.TaskProcessingPlatform.Domain.deps.json
+D:\Learn\ASP.NET\src\AI.TaskProcessingPlatform.Domain\bin\Release\net10.0\AI.TaskProcessingPlatform.Domain.dll
+D:\Learn\ASP.NET\src\AI.TaskProcessingPlatform.Domain\bin\Release\net10.0\AI.TaskProcessingPlatform.Domain.pdb
+D:\Learn\ASP.NET\src\AI.TaskProcessingPlatform.Domain\obj\Release\net10.0\AI.TaskProcessingPlatform.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Learn\ASP.NET\src\AI.TaskProcessingPlatform.Domain\obj\Release\net10.0\AI.TaskProcessingPlatform.Domain.AssemblyInfoInputs.cache
+D:\Learn\ASP.NET\src\AI.TaskProcessingPlatform.Domain\obj\Release\net10.0\AI.TaskProcessingPlatform.Domain.AssemblyInfo.cs
+D:\Learn\ASP.NET\src\AI.TaskProcessingPlatform.Domain\obj\Release\net10.0\AI.TaskProcessingPlatform.Domain.csproj.CoreCompileInputs.cache
+D:\Learn\ASP.NET\src\AI.TaskProcessingPlatform.Domain\obj\Release\net10.0\AI.TaskProcessingPlatform.Domain.dll
+D:\Learn\ASP.NET\src\AI.TaskProcessingPlatform.Domain\obj\Release\net10.0\refint\AI.TaskProcessingPlatform.Domain.dll
+D:\Learn\ASP.NET\src\AI.TaskProcessingPlatform.Domain\obj\Release\net10.0\AI.TaskProcessingPlatform.Domain.pdb
+D:\Learn\ASP.NET\src\AI.TaskProcessingPlatform.Domain\obj\Release\net10.0\ref\AI.TaskProcessingPlatform.Domain.dll
